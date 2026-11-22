@@ -1,0 +1,137 @@
+.catalog-page {
+  padding-bottom: 5rem;
+}
+
+.catalog-hero {
+  background: linear-gradient(135deg, #1a0a2e 0%, #290d4a 100%);
+  color: #ffffff;
+  padding: 3.5rem 0;
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.catalog-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--color-gold);
+  margin-bottom: 0.8rem;
+}
+
+.catalog-subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.search-active-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: rgba(212, 175, 55, 0.2);
+  border: 1px solid var(--color-gold);
+  padding: 0.4rem 1.2rem;
+  border-radius: 30px;
+  margin-top: 1.2rem;
+  font-size: 0.95rem;
+  color: var(--color-gold-light);
+}
+
+.search-active-pill button {
+  background: transparent;
+  color: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.catalog-layout {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.catalog-main {
+  flex-grow: 1;
+}
+
+.catalog-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  margin-bottom: 2rem;
+}
+
+.results-count {
+  font-size: 0.95rem;
+  color: var(--color-text-dark);
+}
+
+.results-count strong {
+  color: var(--color-primary);
+  font-size: 1.1rem;
+}
+
+.sort-box {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.sort-box label {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.sort-box select {
+  width: auto;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg-main);
+}
+
+/* ترقيم الصفحات */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 3.5rem;
+}
+
+.page-btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-dark);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.page-btn:hover:not(:disabled) {
+  border-color: var(--color-gold);
+  color: var(--color-primary);
+}
+
+.page-btn.active {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+}
+
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .catalog-layout {
+    flex-direction: column;
+  }
+}

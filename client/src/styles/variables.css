@@ -1,0 +1,46 @@
+/* متغيرات التصميم الرئيسية - الجبيري للعطور */
+:root {
+  /* ألوان الخلفية */
+  --color-bg-main: #FAF8F5;
+  --color-bg-dark: #1A0A2E;
+
+  /* الألوان الأساسية */
+  --color-primary: #6B21A8;
+  --color-primary-light: #8B5CF6;
+  --color-primary-dark: #4C1D95;
+
+  /* اللون الذهبي */
+  --color-gold: #D4AF37;
+  --color-gold-light: #E8C860;
+
+  /* ألوان النصوص */
+  --color-text-dark: #2D2D2D;
+  --color-text-light: #FFFFFF;
+  --color-text-muted: #6B7280;
+
+  /* ألوان البطاقات والحدود */
+  --color-card-bg: #F5F0FF;
+  --color-border: #E5E7EB;
+
+  /* ألوان الحالات */
+  --color-success: #10B981;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+
+  /* الخط الأساسي */
+  --font-primary: 'Tajawal', sans-serif;
+
+  /* الظلال */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 15px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.15);
+  --shadow-gold: 0 4px 20px rgba(212, 175, 55, 0.3);
+
+  /* الحواف المستديرة */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* الانتقالات */
+  --transition: all 0.3s ease;
+}

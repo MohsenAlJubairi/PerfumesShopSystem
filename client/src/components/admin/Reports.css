@@ -1,0 +1,137 @@
+.reports-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.reports-header h2 {
+  font-size: 1.8rem;
+  color: var(--color-bg-dark);
+  font-weight: 800;
+  margin-bottom: 0.3rem;
+}
+
+.reports-header p {
+  color: var(--color-text-muted);
+}
+
+.summary-cards-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.rep-card {
+  background: #ffffff;
+  padding: 1.8rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.rep-card-title {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.rep-card-val {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--color-bg-dark);
+}
+
+.rep-card-val.gold-val {
+  color: #a87f00;
+}
+
+.rep-card-val.purple-val {
+  color: var(--color-primary);
+}
+
+.rep-card-sub {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.chart-panel {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.chart-panel h3 {
+  font-size: 1.25rem;
+  color: var(--color-bg-dark);
+  margin-bottom: 0.3rem;
+}
+
+.chart-sub {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 2rem;
+}
+
+.bars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.bar-labels strong {
+  color: var(--color-bg-dark);
+}
+
+.bar-labels span {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  background: #f1f5f9;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.6s ease;
+}
+
+.progress-fill.purple-fill {
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-light));
+}
+
+.progress-fill.gold-fill {
+  background: linear-gradient(90deg, #aa820a, var(--color-gold));
+}
+
+@media (max-width: 900px) {
+  .summary-cards-row {
+    grid-template-columns: 1fr;
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}

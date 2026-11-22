@@ -1,0 +1,24 @@
+.featured-section {
+  padding: 5rem 0;
+  background-color: var(--color-bg-main);
+}
+
+.section-badge {
+  display: inline-block;
+  color: var(--color-gold);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.featured-bottom-action {
+  margin-top: 3.5rem;
+  text-align: center;
+}
+
+.see-all-btn {
+  font-size: 1.05rem;
+  padding: 0.9rem 2.5rem;
+}

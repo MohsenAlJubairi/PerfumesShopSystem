@@ -1,0 +1,280 @@
+.perfume-details-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3.5rem;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+/* المعرض */
+.details-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.main-image-box {
+  position: relative;
+  width: 100%;
+  padding-top: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: #fcf9f5;
+  border: 1px solid var(--color-border);
+}
+
+.active-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.active-img:hover {
+  transform: scale(1.05);
+}
+
+.gallery-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #d4af37, #f3e5ab);
+  color: #1a0a2e;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 20px;
+  box-shadow: var(--shadow-gold);
+}
+
+.thumbnails-row {
+  display: flex;
+  gap: 0.8rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.thumb-box {
+  width: 75px;
+  height: 75px;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  overflow: hidden;
+  cursor: pointer;
+  flex-shrink: 0;
+  background: #f8f6f2;
+  transition: all 0.2s ease;
+}
+
+.thumb-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb-box.selected {
+  border-color: var(--color-gold);
+  transform: scale(1.05);
+}
+
+/* معلومات العطر */
+.details-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.details-brand {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.4rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.details-brand strong {
+  color: var(--color-gold);
+}
+
+.details-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-bg-dark);
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.details-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.reviews-count {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.details-price-box {
+  background: var(--color-card-bg);
+  padding: 1.2rem 1.5rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  border: 1px solid rgba(107, 33, 168, 0.15);
+}
+
+.price-title {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.details-price-value {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--color-primary);
+}
+
+.tax-inclusive {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* الأحجام */
+.sizes-section {
+  margin-bottom: 1.8rem;
+}
+
+.sizes-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-bg-dark);
+  margin-bottom: 0.8rem;
+}
+
+.sizes-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.size-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.6rem 1.2rem;
+  background: var(--color-bg-main);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+}
+
+.size-btn:hover {
+  border-color: var(--color-gold);
+}
+
+.size-btn.active {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: var(--color-gold);
+  box-shadow: var(--shadow-sm);
+}
+
+.size-ml {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-bg-dark);
+}
+
+.size-price {
+  font-size: 0.8rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* أزرار العمليات */
+.details-actions {
+  margin-bottom: 2rem;
+}
+
+.order-wa-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.15rem;
+}
+
+.btn-icon {
+  font-size: 1.4rem;
+}
+
+/* الوصف */
+.details-description {
+  margin-bottom: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.details-description h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-bg-dark);
+  margin-bottom: 0.8rem;
+}
+
+.details-description p {
+  color: #4b5563;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* الضمانات */
+.guarantees-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--color-border);
+}
+
+.guarantee-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem;
+  background: #faf8f5;
+  border-radius: var(--radius-sm);
+}
+
+.guarantee-icon {
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  flex-shrink: 0;
+}
+
+.guarantee-item h5 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-bg-dark);
+  margin-bottom: 0.2rem;
+}
+
+.guarantee-item p {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 900px) {
+  .perfume-details-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+  }
+}

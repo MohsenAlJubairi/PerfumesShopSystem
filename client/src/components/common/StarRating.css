@@ -1,0 +1,32 @@
+.star-rating-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  direction: ltr; /* لترتيب النجوم من اليسار لليمين */
+}
+
+.stars-container {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star-icon {
+  transition: transform 0.2s ease;
+}
+
+.star-icon.filled,
+.star-icon.half {
+  color: var(--color-gold);
+}
+
+.star-icon.empty {
+  color: #d1d5db;
+}
+
+.rating-number {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  direction: rtl;
+}
