@@ -1,29 +1,94 @@
+# ==========================================
 # Dependencies
+# ==========================================
 node_modules/
-client/node_modules/
-server/node_modules/
+*/node_modules/
+.pnp
+.pnp.js
 
-# Environment
+# ==========================================
+# Environment Variables & Sensitive Data
+# ==========================================
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
+*.env
+*.env.*
 
-# Build
+# ==========================================
+# Production Builds & Output Artifacts
+# ==========================================
+dist/
+build/
+out/
 client/dist/
 client/build/
+*.tsbuildinfo
 
-# Uploads
+# ==========================================
+# Uploads & Media Files (Except .gitkeep)
+# ==========================================
+uploads/*
+!uploads/.gitkeep
 server/uploads/*
 !server/uploads/.gitkeep
 
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
+# ==========================================
+# Logs & Debugging
+# ==========================================
+logs/
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# Caches & Temporary Runtime Files
+# ==========================================
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.vite/
+client/.vite/
+client/node_modules/.vite/
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ==========================================
+# Testing & Code Coverage
+# ==========================================
+coverage/
+.nyc_output/
+
+# ==========================================
+# IDE & Code Editors
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+*.user
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Operating System Artifacts
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
