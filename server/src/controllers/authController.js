@@ -22,7 +22,9 @@ const generateToken = (id) => {
  */
 export const login = async (req, res, next) => {
   try {
-    const { username, password } = req.body;
+    const rawUsername = req.body?.username;
+    const password = req.body?.password;
+    const username = typeof rawUsername === 'string' ? rawUsername.trim() : '';
 
     // التحقق من وجود البيانات المطلوبة
     if (!username || !password) {
@@ -31,8 +33,14 @@ export const login = async (req, res, next) => {
       );
     }
 
-    // البحث عن المسؤول مع تضمين كلمة المرور
-    const admin = await Admin.findOne({ username }).select('+password');
+    // البحث عن المسؤول (باسم المستخدم أو البريد مع تجاهل حالة الأحرف) وتضمين كلمة المرور
+    const escapedUsername = username.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const admin = await Admin.findOne({
+      $or: [
+        { username: new RegExp(`^${escapedUsername}$`, 'i') },
+        { email: username.toLowerCase() },
+      ],
+    }).select('+password');
 
     if (!admin) {
       return next(new AppError('بيانات الدخول غير صحيحة', 401));

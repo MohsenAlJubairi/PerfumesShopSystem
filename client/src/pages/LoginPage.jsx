@@ -24,12 +24,18 @@ const LoginPage = () => {
     setLoading(true);
 
     try {
-      await login(username, password);
+      await login(username.trim(), password);
       navigate('/admin');
     } catch (err) {
-      setError(
-        err.response?.data?.message || 'اسم المستخدم أو كلمة المرور غير صحيحة'
-      );
+      if (!err.response) {
+        setError(
+          'تعذر الاتصال بالخادم. تأكد من تشغيل السيرفر أو انتظر 30-60 ثانية إذا كانت الاستضافة في وضع السكون ثم أعد المحاولة.'
+        );
+      } else {
+        setError(
+          err.response?.data?.message || 'اسم المستخدم أو كلمة المرور غير صحيحة'
+        );
+      }
     } finally {
       setLoading(false);
     }
