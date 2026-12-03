@@ -107,7 +107,7 @@ const ContactPage = () => {
                 <div className="info-icon"><FiMapPin /></div>
                 <div>
                   <h5>مقر الإدارة والمستودع</h5>
-                  <p>المملكة العربية السعودية، مدينة الرياض</p>
+                  <p>لحج - الفيوش</p>
                 </div>
               </div>
 

@@ -70,7 +70,7 @@ const Footer = () => {
             </li>
             <li>
               <FiMapPin className="contact-icon" />
-              <span>المملكة العربية السعودية، الرياض</span>
+              <span>لحج - الفيوش</span>
             </li>
             <li>
               <FiMessageSquare className="contact-icon" />
